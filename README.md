@@ -28,3 +28,5 @@
 - Repository: BaiTapLinux_GitHub
 - Số lượng commit: 2
 - Đường dẫn GitHub: https://github.com/trandangtienmi12-jpg/BaiTapLinux_GitHub
+
+- Trạng thái: Đã kiểm tra và hoàn thiện trên WSL2
